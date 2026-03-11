@@ -1,10 +1,10 @@
-# 🚀 Hybrid Learning-Adaptive Skip Lists
+#  Hybrid Learning-Adaptive Skip Lists
 
 > Combining machine learning predictions with runtime frequency adaptation to build smarter, faster skip lists.
 
 ---
 
-## 📌 Overview
+##  Overview
 
 Traditional skip lists rely on randomization for level assignment — completely blind to real-world access patterns. This project proposes and benchmarks a **Hybrid Learning-Adaptive Skip List** that:
 
@@ -14,7 +14,7 @@ Traditional skip lists rely on randomization for level assignment — completely
 
 ---
 
-## 🧠 Key Idea
+##  Key Idea
 
 ```
 Standard Skip List:  random level assignment → ignores hot keys
@@ -25,7 +25,7 @@ Hybrid Skip List:    ML init + dynamic restructuring → best of both worlds
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 hybrid-skip-list/
@@ -51,7 +51,7 @@ hybrid-skip-list/
 
 ---
 
-## ⚙️ System Variants
+##  System Variants
 
 | Variant | Level Assignment | Runtime Adaptation |
 |---|---|---|
@@ -62,7 +62,7 @@ hybrid-skip-list/
 
 ---
 
-## 🔧 Implementation Details
+##  Implementation Details
 
 ### Level Generation (Baseline)
 
@@ -105,7 +105,7 @@ def restructure(skip_list, frequency):
 
 ---
 
-## 🧪 Workloads
+##  Workloads
 
 ### Uniform
 ```python
@@ -126,7 +126,7 @@ Phase 2 hot keys: {70, 80, 90}  →  workload shifts mid-run
 
 ---
 
-## 📊 Metrics
+##  Metrics
 
 - **Average search path length** — node comparisons per query
 - **Query latency** — wall-clock time per search
@@ -135,7 +135,7 @@ Phase 2 hot keys: {70, 80, 90}  →  workload shifts mid-run
 
 ---
 
-## 🏗️ Experimental Setup
+##  Experimental Setup
 
 | Parameter | Values |
 |---|---|
@@ -148,7 +148,7 @@ Phase 2 hot keys: {70, 80, 90}  →  workload shifts mid-run
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -189,7 +189,7 @@ sl.search(42)
 
 ---
 
-## 👥 Team
+##  Team
 
 | Member | Responsibility |
 |---|---|
@@ -200,25 +200,21 @@ sl.search(42)
 
 ---
 
-## 📈 Expected Results
+##  Expected Results
 
 The **Hybrid Skip List** is expected to:
 
-- ✅ Reduce average search path length for hot keys
-- ✅ Adapt faster to workload phase shifts than frequency-only adaptation
-- ✅ Outperform the standard skip list under skewed (Zipf) distributions
-- ✅ Match or exceed ML-only performance on dynamic workloads due to runtime correction
+-  Reduce average search path length for hot keys
+-  Adapt faster to workload phase shifts than frequency-only adaptation
+-  Outperform the standard skip list under skewed (Zipf) distributions
+-  Match or exceed ML-only performance on dynamic workloads due to runtime correction
 
 ---
 
-## 📚 References
+##  References
 
 - Pugh, W. (1990). *Skip Lists: A Probabilistic Alternative to Balanced Trees*. CACM.
 - Kraska, T. et al. (2018). *The Case for Learned Index Structures*. SIGMOD.
 - Idreos, S. et al. (2019). *Auto-Admin: Self-Designing Key-Value Stores*. SIGMOD.
 
 ---
-
-## 📝 License
-
-MIT License. See `LICENSE` for details.
